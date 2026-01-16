@@ -1,0 +1,33 @@
+/* Day 3 - CSS Foundation */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+header {
+    background-color: #d0ed18a2;
+    color: white;
+    padding: 16px;
+}
+
+main {
+    padding: 20px;
+}
+
+form {
+    background-color: rgb(255, 255, 255);
+    padding: 16px;
+    max-width: 400px;
+}
+
+button {
+    background-color: aqua;
+    color: blue;
+}
+
+button:hover {
+    color: blueviolet;
+    background-color: darkgreen;
+}
