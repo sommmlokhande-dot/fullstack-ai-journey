@@ -1,32 +1,22 @@
 /* =========================
-   Day 6 – Responsive Design
+   Day 6 – Responsive Basics
    ========================= */
-/* Base Layout Setup */
 
-header {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-nav {
-  display: flex;
-  gap: 10px;
-}
-
+/* Tablet */
 @media (max-width: 768px) {
 
   header {
-    align-items: flex-start;
+    padding: 16px;
   }
 
   nav {
+    display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 6px;
   }
 
   main {
-    margin: 20px auto;
+    padding: 16px;
   }
 
   form {
@@ -34,6 +24,7 @@ nav {
   }
 }
 
+/* Mobile */
 @media (max-width: 480px) {
 
   body {
@@ -44,7 +35,15 @@ nav {
     font-size: 22px;
   }
 
+  header p {
+    font-size: 14px;
+  }
+
   nav a {
     font-size: 14px;
+  }
+
+  button {
+    width: 100%;
   }
 }
