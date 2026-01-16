@@ -1,33 +1,59 @@
-/* Day 3 - CSS Foundation */
+/* Day 4 – CSS Box Model & Layout */
+
+* {
+  box-sizing: border-box;
+}
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
 }
 
+/* HEADER */
 header {
-    background-color: #d0ed18a2;
-    color: white;
-    padding: 16px;
+  background-color: #222;
+  color: white;
+  padding: 20px;
 }
 
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+/* MAIN */
 main {
-    padding: 20px;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
 }
 
+/* FORM */
 form {
-    background-color: rgb(255, 255, 255);
-    padding: 16px;
-    max-width: 400px;
+  background-color: white;
+  padding: 20px;
+  max-width: 400px;
+  margin-top: 20px;
 }
 
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+/* BUTTON */
 button {
-    background-color: aqua;
-    color: blue;
+  padding: 10px 16px;
+  background-color: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
 }
 
 button:hover {
-    color: blueviolet;
-    background-color: darkgreen;
+  background-color: #444;
 }
