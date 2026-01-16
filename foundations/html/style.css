@@ -1,49 +1,52 @@
 /* =========================
-   Day 6 – Responsive Basics
+   Day 7 – Layout Polish
    ========================= */
 
-/* Tablet */
-@media (max-width: 768px) {
-
-  header {
-    padding: 16px;
-  }
-
-  nav {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  main {
-    padding: 16px;
-  }
-
-  form {
-    max-width: 100%;
-  }
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-/* Mobile */
-@media (max-width: 480px) {
+nav {
+  display: flex;
+  gap: 16px;
+}
 
-  body {
-    font-size: 14px;
-  }
+main {
+  max-width: 900px;
+  margin: 32px auto;
+}
 
-  header h1 {
-    font-size: 22px;
-  }
+section {
+  margin-bottom: 32px;
+}
 
-  header p {
-    font-size: 14px;
-  }
+h2 {
+  margin-bottom: 12px;
+}
 
-  nav a {
-    font-size: 14px;
-  }
+form {
+  margin-top: 16px;
+}
 
-  button {
-    width: 100%;
-  }
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+}
+
+fieldset {
+  border: 1px solid #444;
+  padding: 16px;
+}
+
+legend {
+  padding: 0 8px;
 }
