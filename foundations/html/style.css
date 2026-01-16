@@ -1,52 +1,29 @@
 /* =========================
-   Day 7 – Layout Polish
+   Day 8 – CSS Practice
    ========================= */
 
-header {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-nav {
-  display: flex;
-  gap: 16px;
-}
-
-main {
-  max-width: 900px;
-  margin: 32px auto;
-}
-
-section {
-  margin-bottom: 32px;
-}
-
-h2 {
-  margin-bottom: 12px;
-}
-
+/* FORM CARD IMPROVEMENT */
 form {
-  margin-top: 16px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-label {
-  display: block;
-  margin-bottom: 6px;
-  font-weight: 500;
+/* SECTION SPACING */
+section {
+  margin-bottom: 30px;
 }
 
-input {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 14px;
+/* INPUT FOCUS */
+input:focus {
+  outline: none;
+  border: 2px solid #222;
 }
 
-fieldset {
-  border: 1px solid #444;
-  padding: 16px;
+/* BUTTON IMPROVE */
+button {
+  border-radius: 4px;
 }
 
-legend {
-  padding: 0 8px;
+button:hover {
+  background-color: #000;
 }
