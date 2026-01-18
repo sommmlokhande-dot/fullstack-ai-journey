@@ -1,29 +1,13 @@
 /* =========================
-   Day 8 – CSS Practice
+   Day 9 – Flexbox Basics
    ========================= */
 
-/* FORM CARD IMPROVEMENT */
-form {
-  border-radius: 6px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+nav {
+  display: flex;
+  gap: 12px;
 }
 
-/* SECTION SPACING */
-section {
-  margin-bottom: 30px;
-}
-
-/* INPUT FOCUS */
-input:focus {
-  outline: none;
-  border: 2px solid #222;
-}
-
-/* BUTTON IMPROVE */
-button {
-  border-radius: 4px;
-}
-
-button:hover {
-  background-color: #000;
+header {
+  display: flex;
+  flex-direction: column;
 }
